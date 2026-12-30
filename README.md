@@ -6,6 +6,7 @@ Maintained by [SaveMyCert](https://www.savemycert.com/?utm_source=github&utm_med
 
 ## Contents
 
+- [What is free and what is paid for CCAR-F](#what-is-free-and-what-is-paid-for-ccar-f)
 - [Exam at a glance](#exam-at-a-glance)
 - [Exam domains](#exam-domains)
 - [Syllabus checklist](#syllabus-checklist)
@@ -17,6 +18,15 @@ Maintained by [SaveMyCert](https://www.savemycert.com/?utm_source=github&utm_med
 - [How to study for CCAR-F](#how-to-study-for-ccar-f)
 - [Sample questions](sample-questions.md)
 - [Free resources](#free-resources)
+
+## What is free and what is paid for CCAR-F
+
+- **In this repo:** 20 original [sample questions](sample-questions.md), with every option explained.
+- **On SaveMyCert, no account:** [25 sample questions](https://www.savemycert.com/practice/claude-certified-architect-foundations/sample-questions/?utm_source=github&utm_medium=readme&utm_campaign=ccar-f-study-guide) with every option explained, plus 2 more practice questions a day.
+- **Free account:** every lesson, 5 practice questions a day and one 10-question timed mock.
+- **Pro, $29 once:** unlimited practice and full-length mocks. You pay once for this exam. It is not a subscription.
+
+These questions follow the CCAR-F [exam guide, version 1.2](https://cc.sj-cdn.net/instructor/34hhd92iyp94a0gtbr15cy5jk/public/1796944047/Claude+Certified+Architect+-+Foundations+Exam+Guide+(v1.2).pdf), in effect since December 2026. None are copied from the real exam.
 
 ## Exam at a glance
 
